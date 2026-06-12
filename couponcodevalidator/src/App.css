@@ -1,0 +1,110 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  min-height: 100vh;
+  background-image: url("https://images.unsplash.com/photo-1607083206968-13611e3d76db?w=1600");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.card {
+  width: 850px;
+  max-width: 100%;
+  background: rgba(0, 0, 0, 0.75);
+  backdrop-filter: blur(8px);
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 0 25px cyan;
+}
+
+h1 {
+  color: gold;
+  margin-bottom: 20px;
+}
+
+input {
+  width: 80%;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  outline: none;
+}
+
+button {
+  margin-top: 15px;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  color: white;
+  font-size: 16px;
+  background: linear-gradient(45deg, #ff0080, #00c6ff);
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+.success {
+  color: #00ff99;
+  font-size: 22px;
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+.error {
+  color: #ff4d4d;
+  font-size: 22px;
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+h2 {
+  margin-top: 30px;
+  color: cyan;
+}
+
+.couponGrid {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 15px;
+}
+
+.coupon {
+  padding: 12px;
+  border-radius: 10px;
+  background: linear-gradient(
+    45deg,
+    #ff6b6b,
+    #feca57,
+    #48dbfb
+  );
+  color: white;
+  font-weight: bold;
+  box-shadow: 0 0 10px white;
+}
+
+@media (max-width: 768px) {
+  .couponGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  input {
+    width: 100%;
+  }
+}
